@@ -1,7 +1,7 @@
 const { SlashCommandBuilder, PermissionFlagsBits } = require('discord.js');
 
 module.exports = {
-    data: new SlashCommandBuilder()
+    data: new SlashCommandBuilder(/)
         .setName('repeat')
         .setDescription('Safely repeats a message up to 5 times.')
         // Restricts the command to Administrators right in Discord's UI
