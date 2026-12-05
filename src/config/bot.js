@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Do you did watch?", // required by Discord API, not shown in the client
-        state: "Erm sigma I'm not ts uff",     // this is what people actually see
+        state: "<:happy:554901499231207434>",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
