@@ -24,8 +24,8 @@ export const botConfig = {
     activities: [
       {
         name: "Do you did watch?", // required by Discord API, not shown in the client
-        state: "👏😂",     // this is what people actually see
-        type: 3,              // Custom
+        state: "Anti-Block Strike!",     // this is what people actually see
+        type: 1,              // Custom
       },
     ],
   },
